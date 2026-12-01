@@ -105,7 +105,7 @@ dòng test khi vấn đáp.
 
 | Test | Công cụ | AI viết gì | Sai ở đâu | Em sửa thành | Commit |
 |---|---|---|---|---|---|
-| `test_contact_without_subject_shows_error` | Copilot + pytest-playwright | Tạo test dùng `ContactPage`, gửi form không chọn Subject và kiểm tra lỗi bắt buộc. | `to_contain_text` chỉ kiểm tra chuỗi con, chưa xác nhận toàn bộ nội dung. | `expect(contact.subject_error).to_have_text("Subject is required")` | Chưa commit |
+| `test_contact_without_subject_shows_error` | Copilot + pytest-playwright | Tạo test dùng `ContactPage`, gửi form không chọn Subject và kiểm tra lỗi bắt buộc. | `to_contain_text` chỉ kiểm tra chuỗi con, chưa xác nhận toàn bộ nội dung. | `expect(contact.subject_error).to_have_text("Subject is required")` | `36696ea` → `eb92a36` |
 
 ## CI và bằng chứng
 
